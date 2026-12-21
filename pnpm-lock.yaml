@@ -15,8 +15,8 @@ importers:
         specifier: ^2.12.2
         version: 2.12.2(preact-render-to-string@6.8.4)(preact@11.3.0)
       react-icons:
-        specifier: 5.7.0
-        version: 5.7.0(react@19.3.1)
+        specifier: 5.5.0
+        version: 5.5.0(react@19.3.1)
     devDependencies:
       '@e18e/eslint-plugin':
         specifier: ^0.8.1
@@ -3602,8 +3602,8 @@ packages:
     resolution: {integrity: sha512-s4VSOf6yN0rvbRZGxs8Om5CWj6seneMwK3oDb4lWDH0UPhWcxwOWw5+qk24bxq87szX1ydrwylIOp2uG1ojUpA==}
     engines: {node: '>= 0.8'}
 
-  react-icons@5.7.0:
-    resolution: {integrity: sha512-LBLy340Rzqy6+/yVhZKT3B/QpP1BZaesGqasf09HPOBzRarcDIFH0WwXlXQfE7q7ipxK4MSiC5DIBWURCny6fw==}
+  react-icons@5.5.0:
+    resolution: {integrity: sha512-MEFcXdkP3dLo8uumGI5xN3lDFNsRtrjbOEKDLD7yv76v4wpnEq2Lt2qeHaQOr34I/wPN3s3+N08WkQ+CW37Xiw==}
     peerDependencies:
       react: '*'
 
@@ -7723,7 +7723,7 @@ snapshots:
       iconv-lite: 0.4.24
       unpipe: 1.0.0
 
-  react-icons@5.7.0(react@19.3.1):
+  react-icons@5.5.0(react@19.3.1):
     dependencies:
       react: 19.3.1
 
